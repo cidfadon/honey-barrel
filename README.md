@@ -21,7 +21,7 @@ Finish the installation and reboot the machine into Debian.
 Because this is a minimal installation, you will need to install sudo and add `me` to sudoers, if you decided to install base system instead you can skip this and jump to the next step.
 
 ```bash
-su -c "apt update && apt install -y sudo && usermod -aG sudo me"
+su -c "apt update && apt install -y sudo && /usr/sbin/usermod -aG sudo me"
 ```
 
 *LOGOUT OF YOUR SESSION AND LOGIN AGAIN*
